@@ -1,6 +1,7 @@
 # Garden Paths Atlas
 
-Imported website: https://github.com/Fresh-Teacher/remix-of-remix-of-remix-of-garden-paths-paper-atlas/settings
+Imported website
+https://github.com/Fresh-Teacher/remix-of-remix-of-remix-of-garden-paths-paper-atlas/settings
 
 This project was built with [Lovable](https://lovable.dev).
 
